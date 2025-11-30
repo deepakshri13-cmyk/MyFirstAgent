@@ -1,0 +1,11 @@
+# ollama_model: "mistral"
+# collection_name: "oms_code"
+# code_path: "/Users/d0s08hk/Documents/GitHub/oms-common"
+# vector_store_path: "./vector_store/chroma_db"
+# chunk_lines: 200
+# chunk_overlap: 20
+
+code_path: "/Users/d0s08hk/Documents/GitHub/oms-common"
+vector_store_path: "./vector_store"
+collection_name: "oms_code_index"
+ollama_model: "mistral"
